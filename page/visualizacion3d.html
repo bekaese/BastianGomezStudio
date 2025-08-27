@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visualización 3D</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../estilos.css">
+
+</head>
+
+<body>
+  <header class="navbar">
+    <div> <!--el logo siempre llevara al inicio (index)-->
+      <a href="../index.html">
+        <img src="../medios/logo.jpg" alt="logo con letras b y g">
+      </a>
+    </div>
+    <button class="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+    <nav class="menu">
+      <a href="../page/plantasilustradas.html">PLANTAS ILUSTRADAS</a>
+      <a href="../page/visualizacion3d.html">VISUALIZACIÓN 3D</a>
+      <a href="../page/contacto.html">CONTACTO</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="container py-5">
+      <div class="row g-3">
+        <div class="col-md-4">
+          <img src="../medios/Bricsa_Hacienda-El-Remanso_Living.jpg" class="img-fluid rounded shadow-sm galeria-item"
+            alt="render 1" data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Living El Remanso"
+            data-desc="Un espacio amplio y luminoso con diseño moderno."
+            data-extra="Diseñado para brindar comodidad y elegancia.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/CVSUR_Proyecto-Vichuquen_Dormitorio-1.jpg"
+            class="img-fluid rounded shadow-sm galeria-item" alt="render 2" data-bs-toggle="modal"
+            data-bs-target="#imageModal" data-title="Dormitorio Vichuquén"
+            data-desc="Un dormitorio acogedor con acabados de alta calidad."
+            data-extra="Ideal para el descanso y la tranquilidad.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/CVSUR_Proyecto-Vichuquen_Living.jpg" class="img-fluid rounded shadow-sm galeria-item"
+            alt="render 3" data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Living Vichuquén"
+            data-desc="Un espacio social con conexión a la terraza." data-extra="Perfecto para reuniones familiares.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/CVSUR_Proyecto-Vichuquen_Terraza.jpg" class="img-fluid rounded shadow-sm galeria-item"
+            alt="render 4" data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Terraza con Vista"
+            data-desc="Amplia terraza con vista panorámica." data-extra="Ideal para compartir momentos inolvidables.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/Fundamenta_Eco-Vicuna_Fachada.jpg" class="img-fluid rounded shadow-sm galeria-item"
+            alt="render 5" data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Fachada Eco Vicuña"
+            data-desc="Diseño arquitectónico moderno y sustentable." data-extra="Pensado en armonía con el entorno.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/Hacienda-el-Remanso-Bricsa-2.jpg" class="img-fluid rounded shadow-sm galeria-item"
+            alt="render 6" data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Interior El Remanso"
+            data-desc="Espacios conectados que maximizan la luz natural."
+            data-extra="Comodidad y diseño en cada rincón.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/Merrick-Miami-2.jpg" class="img-fluid rounded shadow-sm galeria-item" alt="render 7"
+            data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Proyecto Miami"
+            data-desc="Arquitectura contemporánea con estilo único." data-extra="Exclusividad y lujo en cada detalle.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/PATIO.jpg" class="img-fluid rounded shadow-sm galeria-item" alt="render 8"
+            data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Patio Moderno"
+            data-desc="Espacio exterior amplio y acogedor." data-extra="Un ambiente perfecto para relajarse.">
+        </div>
+        <div class="col-md-4">
+          <img src="../medios/Tamango-Aysen.jpg" class="img-fluid rounded shadow-sm galeria-item" alt="render 9"
+            data-bs-toggle="modal" data-bs-target="#imageModal" data-title="Casa en Aysén"
+            data-desc="Un hogar en un entorno natural privilegiado."
+            data-extra="Diseñado para vivir en conexión con la naturaleza.">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- MODAL -->
+  <div class="modal fade" id="imageModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-centered">
+      <div class="modal-content p-3">
+        <div class="modal-body d-flex flex-column flex-md-row align-items-center gap-4">
+          <!-- Imagen -->
+          <div class="modal-img flex-fill text-center">
+            <img id="modalImage" src="" alt="" class="img-fluid rounded shadow">
+          </div>
+          <!-- Texto -->
+          <div class="modal-text flex-fill">
+            <h4 id="modalTitle">Título aquí</h4>
+            <p id="modalDesc">Descripción aquí</p>
+            <p id="modalExtra" class="fw-light text-muted">Extra aquí</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>2025 Bastián Gómez Studio. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+  <script>
+    const modal = document.getElementById('imageModal');
+    const modalImage = document.getElementById('modalImage');
+    const modalTitle = document.getElementById('modalTitle');
+    const modalDesc = document.getElementById('modalDesc');
+    const modalExtra = document.getElementById('modalExtra');
+
+    modal.addEventListener('show.bs.modal', event => {
+      const img = event.relatedTarget; // imagen clickeada
+      modalImage.src = img.getAttribute('src');
+      modalTitle.textContent = img.getAttribute('data-title');
+      modalDesc.textContent = img.getAttribute('data-desc');
+      modalExtra.textContent = img.getAttribute('data-extra');
+    });
+  </script>
+
+  <script>
+    // JS para alternar el menú en móvil
+    const toggle = document.querySelector(".menu-toggle");
+    const menu = document.querySelector(".menu");
+
+    toggle.addEventListener("click", () => {
+      menu.classList.toggle("menu-activo");
+    });
+  </script>
+
+</body>
+
+</html>

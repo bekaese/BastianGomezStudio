@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BG Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div> <!--el logo siempre llevara al inicio (index)-->
+            <a href="./index.html">
+                <img src="./medios/logo.jpg" alt="logo con letras b y g">
+            </a>
+        </div>
+        <button class="menu-toggle" aria-label="Abrir menú">&#9776</button>
+        <nav class="menu">
+            <a href="./page/plantasilustradas.html">PLANTAS ILUSTRADAS</a>
+            <a href="./page/visualizacion3d.html">VISUALIZACIÓN 3D</a>
+            <a href="./page/contacto.html">CONTACTO</a>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h1>Visualización arquitectónica al nivel de tus proyectos</h1>
+        <h2>Chile - Uruguay - EEUU</h2>
+        <div class="imagen">
+            <img src="./medios/belloto_toma1.jpg" alt="casas estilo colonial">
+        </div>
+    </main>
+
+    <footer>
+        <p>2025 Bastián Gómez Studio. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        // JS para alternar el menú en móvil
+        const toggle = document.querySelector(".menu-toggle");
+        const menu = document.querySelector(".menu");
+
+        toggle.addEventListener("click", () => {
+            menu.classList.toggle("menu-activo");
+        });
+    </script>
+
+</body>
+
+</html>
